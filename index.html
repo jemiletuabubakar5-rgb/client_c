@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ada-Tast Restaurant | Abuja</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="./style.css"></script>
+
+</head>
+<body class="bg-black text-white font-sans overflow-x-hidden">
+
+  <!-- Navbar -->
+  <header class="fixed top-0 w-full bg-black/90 px-6 md:px-12 py-4 shadow-md z-50">
+    <div class="flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-red-600">Ada-Tast</h1>
+      <ul class="hidden md:flex space-x-6 text-white">
+        <li class="hover:text-red-600 cursor-pointer"><a href="#home">Home</a></li>
+        <li class="hover:text-red-600 cursor-pointer"><a href="#menu">Menu</a></li>
+        <li class="hover:text-red-600 cursor-pointer"><a href="#about">About</a></li>
+        <li class="hover:text-red-600 cursor-pointer"><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Carousel -->
+  <section id="home" class="h-screen relative flex items-center justify-center mt-16 overflow-hidden">
+    <!-- Slides -->
+    <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg" class="carousel-slide active" alt="Jollof Rice" loading="lazy">
+    <img src="https://tse2.mm.bing.net/th/id/OIP.R2h84ZGKNPp7iCh6LwKNYwHaHa?pid=Api&P=0&h=220" class="carousel-slide" alt="Egusi Soup" loading="lazy">
+    <img src="https://images.pexels.com/photos/616354/pexels-photo-616354.jpeg" class="carousel-slide" alt="Suya" loading="lazy">
+
+    <!-- Overlay Text -->
+    <div class="relative z-10 text-center px-4">
+      <h2 class="text-4xl md:text-6xl font-extrabold text-red-600 mb-4">Delicious Nigerian Flavors</h2>
+      <p class="text-md md:text-xl text-gray-300 mb-6 max-w-2xl mx-auto">Authentic cuisine served fresh in the heart of Abuja</p>
+      <a href="#menu" class="bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-8 rounded-full transition">Explore Menu</a>
+    </div>
+
+    <!-- Navigation Arrows -->
+    <div class="carousel-arrow left" aria-label="Previous Slide">&#10094;</div>
+    <div class="carousel-arrow right" aria-label="Next Slide">&#10095;</div>
+
+    <!-- Carousel Dots -->
+    <div class="carousel-dots">
+      <div class="carousel-dot active"></div>
+      <div class="carousel-dot"></div>
+      <div class="carousel-dot"></div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="py-20 px-6 md:px-20 bg-black/95">
+    <h3 class="text-4xl font-bold text-red-600 text-center mb-12">Our Menu</h3>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+      <!-- Jollof Rice -->
+      <div class="bg-gray-900 p-6 rounded-lg hover:scale-105 transition-transform shadow-lg">
+        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg" alt="Jollof Rice" class="rounded-lg mb-4 object-cover h-40 w-full">
+        <h4 class="text-2xl font-semibold text-red-600">Jollof Rice</h4>
+        <p class="text-gray-300 mb-2">Smoky, spicy rice served with chicken & plantains.</p>
+        <span class="text-red-500 font-bold text-lg">₦3,500</span>
+      </div>
+
+      <!-- Egusi & Pounded Yam -->
+      <div class="bg-gray-900 p-6 rounded-lg hover:scale-105 transition-transform shadow-lg">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.R2h84ZGKNPp7iCh6LwKNYwHaHa?pid=Api&P=0&h=220" alt="Egusi Soup & Pounded Yam" class="rounded-lg mb-4 object-cover h-40 w-full">
+        <h4 class="text-2xl font-semibold text-red-600">Egusi & Pounded Yam</h4>
+        <p class="text-gray-300 mb-2">Rich egusi soup with soft pounded yam.</p>
+        <span class="text-red-500 font-bold text-lg">₦4,000</span>
+      </div>
+
+      <!-- Suya -->
+      <div class="bg-gray-900 p-6 rounded-lg hover:scale-105 transition-transform shadow-lg">
+        <img src="https://images.pexels.com/photos/616354/pexels-photo-616354.jpeg" alt="Suya" class="rounded-lg mb-4 object-cover h-40 w-full">
+        <h4 class="text-2xl font-semibold text-red-600">Suya</h4>
+        <p class="text-gray-300 mb-2">Spicy grilled skewers with peppers & onions.</p>
+        <span class="text-red-500 font-bold text-lg">₦2,500</span>
+      </div>
+
+      <!-- Moi Moi -->
+      <div class="bg-gray-900 p-6 rounded-lg hover:scale-105 transition-transform shadow-lg">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.Wx1YK9qbV2YPLT2FI9WnuAHaE6?pid=Api&P=0&h=220.jpg" alt="Moi Moi" class="rounded-lg mb-4 object-cover h-40 w-full">
+        <h4 class="text-2xl font-semibold text-red-600">Moi Moi</h4>
+        <p class="text-gray-300 mb-2">Steamed bean pudding with spices and palm oil.</p>
+        <span class="text-red-500 font-bold text-lg">₦1,800</span>
+      </div>
+
+      <!-- Pepper Soup -->
+      <div class="bg-gray-900 p-6 rounded-lg hover:scale-105 transition-transform shadow-lg">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.qCcVaPy6370qPD8g5d4fnQHaJQ?pid=Api&P=0&h=220.jpg" alt="Pepper Soup" class="rounded-lg mb-4 object-cover h-40 w-full">
+        <h4 class="text-2xl font-semibold text-red-600">Pepper Soup</h4>
+        <p class="text-gray-300 mb-2">Spicy meat or fish soup with local spices.</p>
+        <span class="text-red-500 font-bold text-lg">₦2,200</span>
+      </div>
+
+      <!-- Akara -->
+      <div class="bg-gray-900 p-6 rounded-lg hover:scale-105 transition-transform shadow-lg">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.ccWhqR7T5z2Erl0yXep9yQHaEg?pid=Api&P=0&h=220.jpg" alt="Akara" class="rounded-lg mb-4 object-cover h-40 w-full">
+        <h4 class="text-2xl font-semibold text-red-600">Akara</h4>
+        <p class="text-gray-300 mb-2">Deep-fried bean cakes, perfect for breakfast.</p>
+        <span class="text-red-500 font-bold text-lg">₦1,500</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-400 border-t border-gray-700 py-10">
+    <div class="max-w-6xl mx-auto px-6 md:px-12 grid md:grid-cols-3 gap-8">
+      <div>
+        <h4 class="text-red-600 font-bold text-xl mb-4">Ada-Tast</h4>
+        <p>Authentic Nigerian cuisine served with love in Abuja.</p>
+      </div>
+      <div>
+        <h4 class="text-red-600 font-bold text-xl mb-4">Contact</h4>
+        <p>Email: info@ada-tast.com</p>
+        <p>Phone: +234 800 123 4567</p>
+        <p>Address: 123 Victoria Island Rd, Abuja, Nigeria</p>
+      </div>
+      <div>
+        <h4 class="text-red-600 font-bold text-xl mb-4">Follow Us</h4>
+        <div class="flex space-x-4 mt-2">
+          <a href="#" class="hover:text-red-600">Facebook</a>
+          <a href="#" class="hover:text-red-600">Instagram</a>
+          <a href="#" class="hover:text-red-600">Twitter</a>
+        </div>
+      </div>
+    </div>
+    <p class="text-center text-gray-500 mt-8">&copy; 2026 Ada-Tast, Abuja. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Carousel JavaScript -->
+ <script src="./script.js"></script>
+
+</body>
+</html>
